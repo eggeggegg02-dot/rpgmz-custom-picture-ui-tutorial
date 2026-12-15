@@ -1,0 +1,33 @@
+# ============================================================================
+# Strict Whitelist .gitignore (Most Conservative Copyright-Safe Setup)
+# ============================================================================
+# Blocks ALL RPG Maker MZ engine files, core scripts, libraries, RTP assets,
+# audio, fonts, database JSONs, and save files by default.
+# ONLY explicitly whitelisted 100% original files authored by eggeggegg02
+# can be tracked and pushed to GitHub.
+# ============================================================================
+
+# 1. Ignore everything by default
+*
+
+# 2. Allow root repository metadata, license, and tutorials
+!.gitignore
+!LICENSE
+!README.md
+!README_教學說明.md
+!README_Tutorial_EN.md
+!README_チュートリアル_JA.md
+
+# 3. Allow optional original screenshots/docs folder
+!docs/
+!docs/**
+
+# 4. Allow ONLY our original MIT-licensed plugin
+!js/
+!js/plugins/
+!js/plugins/UI_Tutorial_Core.js
+
+# 5. Allow ONLY our original MIT-licensed vector UI SVG assets
+!img/
+!img/pictures/
+!img/pictures/UI_*.svg

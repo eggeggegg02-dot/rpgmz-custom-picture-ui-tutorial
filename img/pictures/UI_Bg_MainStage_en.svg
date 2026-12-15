@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="55%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <g stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="120" x2="1280" y2="120"/>
+    <line x1="0" y1="240" x2="1280" y2="240"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="480" x2="1280" y2="480"/>
+    <line x1="0" y1="600" x2="1280" y2="600"/>
+    <line x1="256" y1="0" x2="256" y2="720"/>
+    <line x1="512" y1="0" x2="512" y2="720"/>
+    <line x1="768" y1="0" x2="768" y2="720"/>
+    <line x1="1024" y1="0" x2="1024" y2="720"/>
+  </g>
+  <rect x="240" y="210" width="800" height="270" rx="20" fill="#0f172a" fill-opacity="0.55" stroke="#d4a853" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="640" y="276" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="28" font-weight="700" fill="#fef3c7">Main Stage Demo (Swap with Your Own Background)</text>
+  <text x="640" y="328" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="19" fill="#cbd5e1">1. Click "Next Month" at bottom-right to test Year 1 M12 → Year 2 M1</text>
+  <text x="640" y="368" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="19" fill="#cbd5e1">2. Click "Settings" to adjust Volume, Display Mode, Resolution &amp; Language</text>
+  <text x="640" y="408" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="19" fill="#cbd5e1">3. Open Common Event 1 in RPG Maker MZ to move or swap button pictures</text>
+  <text x="640" y="450" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="15" fill="#94a3b8">Tip: Drop a same-name .png into img/pictures/ to override any default SVG button</text>
+</svg>

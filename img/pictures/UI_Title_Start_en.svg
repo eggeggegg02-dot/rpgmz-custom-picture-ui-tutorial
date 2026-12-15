@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="72" viewBox="0 0 300 72">
+  <defs>
+    <linearGradient id="btnStart" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2e5fa8"/>
+      <stop offset="100%" stop-color="#1b3a6e"/>
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4a853"/>
+      <stop offset="50%" stop-color="#fbe5a2"/>
+      <stop offset="100%" stop-color="#d4a853"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="294" height="66" rx="14" fill="url(#btnStart)" stroke="url(#goldBorder)" stroke-width="3"/>
+  <rect x="9" y="9" width="282" height="54" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+  <polygon points="40,27 54,36 40,45" fill="#fbe5a2"/>
+  <text x="160" y="45" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="25" font-weight="700" fill="#ffffff" letter-spacing="1.5">New Game</text>
+</svg>

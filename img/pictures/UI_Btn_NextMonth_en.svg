@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="74" viewBox="0 0 250 74">
+  <defs>
+    <linearGradient id="btnNext" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="244" height="68" rx="16" fill="url(#btnNext)" stroke="url(#goldBorder)" stroke-width="3"/>
+  <rect x="9" y="9" width="232" height="56" rx="12" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.5"/>
+  <text x="108" y="46" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="23" font-weight="700" fill="#ffffff">Next Month</text>
+  <polygon points="196,27 214,37 196,47" fill="#fef3c7"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="64" viewBox="0 0 210 64">
+  <defs>
+    <linearGradient id="btnTitle" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="100%" stop-color="#450a0a"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="204" height="58" rx="12" fill="url(#btnTitle)" stroke="#d4a853" stroke-width="2.5"/>
+  <rect x="8" y="8" width="194" height="48" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.2"/>
+  <text x="105" y="40" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="21" font-weight="700" fill="#ffffff">To Title</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="64" viewBox="0 0 210 64">
+  <defs>
+    <linearGradient id="btnSys" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="204" height="58" rx="12" fill="url(#btnSys)" stroke="#d4a853" stroke-width="2.5"/>
+  <rect x="8" y="8" width="194" height="48" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.2"/>
+  <text x="105" y="40" text-anchor="middle" font-family="'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif" font-size="21" font-weight="700" fill="#ffffff" letter-spacing="2">設定</text>
+</svg>
