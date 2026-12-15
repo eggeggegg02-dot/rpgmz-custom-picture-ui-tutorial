@@ -13,6 +13,7 @@
 # 2. Allow root repository metadata, license, and tutorials
 !.gitignore
 !LICENSE
+!CHANGELOG.md
 !README.md
 !README_教學說明.md
 !README_Tutorial_EN.md

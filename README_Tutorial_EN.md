@@ -69,3 +69,9 @@ Open **Common Event 2** to add yearly bonuses, seasonal dialogue, or custom chec
 
 - **Author**: `eggeggegg02`
 - **License**: [MIT License](./LICENSE) (Free for commercial and non-commercial use, modification, and redistribution with attribution)
+- **Steam Workshop (Complete Sample Project)**: [Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856590915) (Ready-to-run project for licensed RPG Maker MZ users on Steam)
+- **Changelog**: [CHANGELOG.md](./CHANGELOG.md)
+
+## 6. AI-Assisted Notice
+
+> Note: Code, SVG assets, and trilingual docs were developed with AI assistance and tested by the author.

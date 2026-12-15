@@ -69,3 +69,9 @@
 
 - **制作**：`eggeggegg02`
 - **ライセンス**：[MIT License](./LICENSE)（商用・非商用を問わず自由に利用・改変・再配布可能です）
+- **Steam ワークショップ（完全版サンプルプロジェクト）**：[Steam ワークショップでサブスクライブ](https://steamcommunity.com/sharedfiles/filedetails/?id=3856590915)（Steam 正規版ユーザーはそのまま起動できるサンプルを入手できます）
+- **更新履歴**：[CHANGELOG.md](./CHANGELOG.md)
+
+## 六、AI支援に関するお知らせ
+
+> ※ 本プロジェクトのコード・SVG素材・三言語解説はAI支援を活用し、作者の実機検証を経て制作しています。

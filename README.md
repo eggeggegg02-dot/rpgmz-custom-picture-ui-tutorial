@@ -4,6 +4,9 @@
 
 A minimal, beginner-friendly **RPG Maker MZ Custom Picture-Click UI Tutorial** powered by **1 single MIT-licensed plugin** (`UI_Tutorial_Core.js`) and original vector SVG UI assets — with zero external plugin dependencies and full **Traditional Chinese / English / Japanese** support.
 
+> 🎮 **Ready-to-Run Sample Project (Steam Workshop)**: [Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856590915)
+> *(For licensed RPG Maker MZ users on Steam who want the complete pre-configured sample project without manually creating the 5 Common Events.)*
+
 ## Features
 
 - **Picture-Button Title Screen (No Skip-Title Plugin)**: Keeps native `Scene_Title`, hides the default text command box, and replaces it with clickable image buttons (`New Game` / `Continue` / `Settings`).
@@ -64,4 +67,11 @@ For detailed customization instructions and architecture explanations, read the 
 
 - **Author**: `eggeggegg02`
 - **License**: [MIT License](LICENSE) — applies strictly to the original plugin (`UI_Tutorial_Core.js`), original SVG assets (`img/pictures/UI_*.svg`), and documentation in this repository.
+- **Changelog**: [CHANGELOG.md](CHANGELOG.md)
 - **Disclaimer**: *RPG Maker MZ* is a registered trademark / copyright of Gotcha Gotcha Games Inc. / YOJI OJIMA. A valid RPG Maker MZ license is required to run this template. This repository is an independent community tutorial and is not affiliated with or endorsed by Gotcha Gotcha Games Inc.
+
+## AI-Assisted Notice / AI 輔助開發聲明 / AI支援に関するお知らせ
+
+- ※ 本專案程式碼、向量 SVG 與三語教學由作者結合 AI 輔助開發並經實測驗證。
+- Note: Code, SVG assets, and trilingual docs were developed with AI assistance and tested by the author.
+- ※ 本プロジェクトのコード・SVG素材・三言語解説はAI支援を活用し、作者の実機検証を経て制作しています。

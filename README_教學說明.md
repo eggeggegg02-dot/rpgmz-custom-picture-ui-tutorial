@@ -102,3 +102,9 @@
 
 - **製作作者**：`eggeggegg02`
 - **授權條款**：[MIT License](./LICENSE)（商業與非商業專案皆可自由使用、修改與二次散佈，僅需保留著作權與授權聲明）
+- **Steam 工作坊完整範例專案**：[前往 Steam 工作坊訂閱](https://steamcommunity.com/sharedfiles/filedetails/?id=3856590915)（正版 Steam 用戶可直接取得已設定好的完整教學專案）
+- **版本迭代紀錄**：[CHANGELOG.md](./CHANGELOG.md)
+
+## 六、AI 輔助開發聲明
+
+> ※ 本專案程式碼、向量 SVG 與三語教學由作者結合 AI 輔助開發並經實測驗證。
