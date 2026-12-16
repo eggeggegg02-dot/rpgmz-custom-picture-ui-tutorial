@@ -19,9 +19,12 @@
 !README_Tutorial_EN.md
 !README_チュートリアル_JA.md
 
-# 3. Allow optional original screenshots/docs folder
+# 3. Allow optional original screenshots/docs folder & CI workflow
 !docs/
 !docs/**
+!.github/
+!.github/workflows/
+!.github/workflows/ci.yml
 
 # 4. Allow ONLY our original MIT-licensed plugin
 !js/

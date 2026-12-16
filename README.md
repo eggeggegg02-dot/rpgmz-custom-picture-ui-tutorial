@@ -1,5 +1,9 @@
 # RPG Maker MZ Custom Picture UI Tutorial
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/eggeggegg02-dot/rpgmz-custom-picture-ui-tutorial/actions/workflows/ci.yml/badge.svg)](https://github.com/eggeggegg02-dot/rpgmz-custom-picture-ui-tutorial/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/badge/release-v1.0.2-green.svg)](https://github.com/eggeggegg02-dot/rpgmz-custom-picture-ui-tutorial/releases)
+
 [教學說明 (繁體中文)](README_教學說明.md) · [Tutorial (English)](README_Tutorial_EN.md) · [チュートリアル (日本語)](README_チュートリアル_JA.md)
 
 A minimal, beginner-friendly **RPG Maker MZ Custom Picture-Click UI Tutorial** powered by **1 single MIT-licensed plugin** (`UI_Tutorial_Core.js`) and original vector SVG UI assets — with zero external plugin dependencies and full **Traditional Chinese / English / Japanese** support.

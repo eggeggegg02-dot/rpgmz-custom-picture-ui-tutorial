@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check plugin JS syntax (node --check)
+        run: node --check js/plugins/UI_Tutorial_Core.js
+
+      - name: Verify strict copyright-safe whitelist (zero MZ core/RTP files)
+        run: |
+          if git ls-files | grep -E '^(data/|js/rmmz_|js/plugins\.js$|game\.rmmzproject$)'; then
+            echo "ERROR: Prohibited RPG Maker MZ engine or database files detected!"
+            exit 1
+          fi
+          echo "Whitelist check passed."

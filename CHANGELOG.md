@@ -2,6 +2,13 @@
 
 All notable changes to **RPG Maker MZ Custom Picture UI Tutorial** are documented in this file.
 
+## [1.0.2] - 2026-12-17
+
+### Added & Changed
+- Added GitHub Actions CI workflow (`.github/workflows/ci.yml`) running `node --check js/plugins/UI_Tutorial_Core.js` and verifying the copyright-safe whitelist.
+- Standardized `LICENSE` copyright holder to `eggeggegg02 and Contributors`.
+- Published GitHub Release `v1.0.2` aligned with `CHANGELOG.md`.
+
 ## [1.0.1] - 2026-12-15
 
 ### Added
